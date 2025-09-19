@@ -1,0 +1,36 @@
+package com.tpln.view.adapter.adapterHelper.module;
+
+import com.tpln.view.adapter.adapterHelper.loadmore.BaseLoadMoreView;
+import com.tpln.view.adapter.adapterHelper.loadmore.SimpleLoadMoreView;
+import kotlin.Metadata;
+import kotlin.jvm.JvmStatic;
+import kotlin.jvm.internal.Intrinsics;
+
+@Metadata(
+   d1 = {"\u0000\u0014\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0006\bÆ\u0002\u0018\u00002\u00020\u0001B\u0007\b\u0002¢\u0006\u0002\u0010\u0002R$\u0010\u0003\u001a\u00020\u00048\u0006@\u0006X\u0087\u000e¢\u0006\u0014\n\u0000\u0012\u0004\b\u0005\u0010\u0002\u001a\u0004\b\u0006\u0010\u0007\"\u0004\b\b\u0010\t¨\u0006\n"},
+   d2 = {"Lcom/tpln/view/adapter/adapterHelper/module/LoadMoreModuleConfig;", "", "()V", "defLoadMoreView", "Lcom/tpln/view/adapter/adapterHelper/loadmore/BaseLoadMoreView;", "getDefLoadMoreView$annotations", "getDefLoadMoreView", "()Lcom/tpln/view/adapter/adapterHelper/loadmore/BaseLoadMoreView;", "setDefLoadMoreView", "(Lcom/tpln/view/adapter/adapterHelper/loadmore/BaseLoadMoreView;)V", "view_release"},
+   k = 1,
+   mv = {1, 6, 0},
+   xi = 48
+)
+public final class LoadMoreModuleConfig {
+   public static final LoadMoreModuleConfig INSTANCE = new LoadMoreModuleConfig();
+   private static BaseLoadMoreView defLoadMoreView = (BaseLoadMoreView)(new SimpleLoadMoreView());
+
+   private LoadMoreModuleConfig() {
+   }
+
+   public static final BaseLoadMoreView getDefLoadMoreView() {
+      return defLoadMoreView;
+   }
+
+   // $FF: synthetic method
+   @JvmStatic
+   public static void getDefLoadMoreView$annotations() {
+   }
+
+   public static final void setDefLoadMoreView(BaseLoadMoreView var0) {
+      Intrinsics.checkNotNullParameter(var0, "<set-?>");
+      defLoadMoreView = var0;
+   }
+}

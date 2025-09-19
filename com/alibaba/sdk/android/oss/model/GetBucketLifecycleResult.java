@@ -1,0 +1,23 @@
+package com.alibaba.sdk.android.oss.model;
+
+import java.util.ArrayList;
+
+public class GetBucketLifecycleResult extends OSSResult {
+   private ArrayList<BucketLifecycleRule> mLifecycleRules;
+
+   public void addLifecycleRule(BucketLifecycleRule var1) {
+      if (this.mLifecycleRules == null) {
+         this.mLifecycleRules = new ArrayList();
+      }
+
+      this.mLifecycleRules.add(var1);
+   }
+
+   public ArrayList<BucketLifecycleRule> getlifecycleRules() {
+      return this.mLifecycleRules;
+   }
+
+   public void setLifecycleRules(ArrayList<BucketLifecycleRule> var1) {
+      this.mLifecycleRules = var1;
+   }
+}

@@ -1,0 +1,33 @@
+package com.tpln.webview.interation;
+
+import android.content.Context;
+import android.webkit.WebView;
+import com.tpln.webview.listener.WebViewListener;
+import kotlin.Metadata;
+import kotlin.jvm.internal.DefaultConstructorMarker;
+
+@Metadata(
+   d1 = {"\u0000$\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\b\u0016\u0018\u00002\u00020\u0001B1\u0012\b\u0010\u0002\u001a\u0004\u0018\u00010\u0003\u0012\n\b\u0002\u0010\u0004\u001a\u0004\u0018\u00010\u0005\u0012\b\u0010\u0006\u001a\u0004\u0018\u00010\u0007\u0012\n\b\u0002\u0010\b\u001a\u0004\u0018\u00010\t¢\u0006\u0002\u0010\n¨\u0006\u000b"},
+   d2 = {"Lcom/tpln/webview/interation/EBookCommonInteraction;", "Lcom/tpln/webview/interation/CommonInteraction;", "context", "Landroid/content/Context;", "webView", "Landroid/webkit/WebView;", "gson", "", "mWebViewListener", "Lcom/tpln/webview/listener/WebViewListener;", "(Landroid/content/Context;Landroid/webkit/WebView;Ljava/lang/String;Lcom/tpln/webview/listener/WebViewListener;)V", "webview_release"},
+   k = 1,
+   mv = {1, 6, 0},
+   xi = 48
+)
+public class EBookCommonInteraction extends CommonInteraction {
+   public EBookCommonInteraction(Context var1, WebView var2, String var3, WebViewListener var4) {
+      super(var1, var2, var3, var4);
+   }
+
+   // $FF: synthetic method
+   public EBookCommonInteraction(Context var1, WebView var2, String var3, WebViewListener var4, int var5, DefaultConstructorMarker var6) {
+      if ((var5 & 2) != 0) {
+         var2 = null;
+      }
+
+      if ((var5 & 8) != 0) {
+         var4 = null;
+      }
+
+      this(var1, var2, var3, var4);
+   }
+}

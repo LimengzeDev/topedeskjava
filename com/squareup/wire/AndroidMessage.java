@@ -1,0 +1,106 @@
+package com.squareup.wire;
+
+import android.os.Parcel;
+import android.os.Parcelable;
+import java.lang.reflect.Array;
+import java.util.Objects;
+import kotlin.Metadata;
+import kotlin.jvm.JvmClassMappingKt;
+import kotlin.jvm.JvmStatic;
+import kotlin.jvm.internal.DefaultConstructorMarker;
+import kotlin.jvm.internal.Intrinsics;
+import kotlin.reflect.KClass;
+import okio.ByteString;
+
+@Metadata(
+   bv = {1, 0, 3},
+   d1 = {"\u00008\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\b\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0004\b&\u0018\u0000 \u0012*\u0014\b\u0000\u0010\u0001*\u000e\u0012\u0004\u0012\u0002H\u0001\u0012\u0004\u0012\u0002H\u00030\u0002*\u0014\b\u0001\u0010\u0003*\u000e\u0012\u0004\u0012\u0002H\u0001\u0012\u0004\u0012\u0002H\u00030\u00042\u000e\u0012\u0004\u0012\u0002H\u0001\u0012\u0004\u0012\u0002H\u00030\u00022\u00020\u0005:\u0002\u0012\u0013B\u001d\b\u0004\u0012\f\u0010\u0006\u001a\b\u0012\u0004\u0012\u00028\u00000\u0007\u0012\u0006\u0010\b\u001a\u00020\t¢\u0006\u0002\u0010\nJ\b\u0010\u000b\u001a\u00020\fH\u0016J\u0018\u0010\r\u001a\u00020\u000e2\u0006\u0010\u000f\u001a\u00020\u00102\u0006\u0010\u0011\u001a\u00020\fH\u0016¨\u0006\u0014"},
+   d2 = {"Lcom/squareup/wire/AndroidMessage;", "M", "Lcom/squareup/wire/Message;", "B", "Lcom/squareup/wire/Message$Builder;", "Landroid/os/Parcelable;", "adapter", "Lcom/squareup/wire/ProtoAdapter;", "unknownFields", "Lokio/ByteString;", "(Lcom/squareup/wire/ProtoAdapter;Lokio/ByteString;)V", "describeContents", "", "writeToParcel", "", "dest", "Landroid/os/Parcel;", "flags", "Companion", "ProtoAdapterCreator", "wire-runtime"},
+   k = 1,
+   mv = {1, 4, 0}
+)
+public abstract class AndroidMessage<M extends Message<M, B>, B extends Message.Builder<M, B>> extends Message<M, B> implements Parcelable {
+   public static final Companion Companion = new Companion((DefaultConstructorMarker)null);
+
+   protected AndroidMessage(ProtoAdapter<M> var1, ByteString var2) {
+      Intrinsics.checkNotNullParameter(var1, "adapter");
+      Intrinsics.checkNotNullParameter(var2, "unknownFields");
+      super(var1, var2);
+   }
+
+   @JvmStatic
+   public static final <E> Parcelable.Creator<E> newCreator(ProtoAdapter<E> var0) {
+      return Companion.newCreator(var0);
+   }
+
+   public int describeContents() {
+      return 0;
+   }
+
+   public void writeToParcel(Parcel var1, int var2) {
+      Intrinsics.checkNotNullParameter(var1, "dest");
+      var1.writeByteArray(this.encode());
+   }
+
+   @Metadata(
+      bv = {1, 0, 3},
+      d1 = {"\u0000\u001a\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\b\u0086\u0003\u0018\u00002\u00020\u0001B\u0007\b\u0002¢\u0006\u0002\u0010\u0002J\"\u0010\u0003\u001a\b\u0012\u0004\u0012\u0002H\u00050\u0004\"\u0004\b\u0002\u0010\u00052\f\u0010\u0006\u001a\b\u0012\u0004\u0012\u0002H\u00050\u0007H\u0007¨\u0006\b"},
+      d2 = {"Lcom/squareup/wire/AndroidMessage$Companion;", "", "()V", "newCreator", "Landroid/os/Parcelable$Creator;", "E", "adapter", "Lcom/squareup/wire/ProtoAdapter;", "wire-runtime"},
+      k = 1,
+      mv = {1, 4, 0}
+   )
+   public static final class Companion {
+      private Companion() {
+      }
+
+      // $FF: synthetic method
+      public Companion(DefaultConstructorMarker var1) {
+         this();
+      }
+
+      @JvmStatic
+      public final <E> Parcelable.Creator<E> newCreator(ProtoAdapter<E> var1) {
+         Intrinsics.checkNotNullParameter(var1, "adapter");
+         return (Parcelable.Creator)(new ProtoAdapterCreator(var1));
+      }
+   }
+
+   @Metadata(
+      bv = {1, 0, 3},
+      d1 = {"\u0000*\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u0011\n\u0000\n\u0002\u0010\b\n\u0002\b\u0002\b\u0002\u0018\u0000*\u0004\b\u0002\u0010\u00012\b\u0012\u0004\u0012\u0002H\u00010\u0002B\u0015\b\u0000\u0012\f\u0010\u0003\u001a\b\u0012\u0004\u0012\u00028\u00020\u0004¢\u0006\u0002\u0010\u0005J\u0015\u0010\u0006\u001a\u00028\u00022\u0006\u0010\u0007\u001a\u00020\bH\u0016¢\u0006\u0002\u0010\tJ\u001b\u0010\n\u001a\b\u0012\u0004\u0012\u00028\u00020\u000b2\u0006\u0010\f\u001a\u00020\rH\u0016¢\u0006\u0002\u0010\u000eR\u0014\u0010\u0003\u001a\b\u0012\u0004\u0012\u00028\u00020\u0004X\u0082\u0004¢\u0006\u0002\n\u0000¨\u0006\u000f"},
+      d2 = {"Lcom/squareup/wire/AndroidMessage$ProtoAdapterCreator;", "M", "Landroid/os/Parcelable$Creator;", "adapter", "Lcom/squareup/wire/ProtoAdapter;", "(Lcom/squareup/wire/ProtoAdapter;)V", "createFromParcel", "input", "Landroid/os/Parcel;", "(Landroid/os/Parcel;)Ljava/lang/Object;", "newArray", "", "size", "", "(I)[Ljava/lang/Object;", "wire-runtime"},
+      k = 1,
+      mv = {1, 4, 0}
+   )
+   private static final class ProtoAdapterCreator<M> implements Parcelable.Creator<M> {
+      private final ProtoAdapter<M> adapter;
+
+      public ProtoAdapterCreator(ProtoAdapter<M> var1) {
+         Intrinsics.checkNotNullParameter(var1, "adapter");
+         super();
+         this.adapter = var1;
+      }
+
+      public M createFromParcel(Parcel var1) {
+         Intrinsics.checkNotNullParameter(var1, "input");
+         ProtoAdapter var2 = this.adapter;
+         byte[] var3 = var1.createByteArray();
+         Intrinsics.checkNotNullExpressionValue(var3, "input.createByteArray()");
+         return var2.decode(var3);
+      }
+
+      public M[] newArray(int var1) {
+         KClass var2 = this.adapter.getType();
+         Class var3;
+         if (var2 != null) {
+            var3 = JvmClassMappingKt.getJavaObjectType(var2);
+         } else {
+            var3 = null;
+         }
+
+         Object var4 = Array.newInstance(var3, var1);
+         Objects.requireNonNull(var4, "null cannot be cast to non-null type kotlin.Array<M>");
+         return (Object[])var4;
+      }
+   }
+}

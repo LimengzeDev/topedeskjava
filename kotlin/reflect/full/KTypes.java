@@ -1,0 +1,33 @@
+package kotlin.reflect.full;
+
+import kotlin.Metadata;
+import kotlin.jvm.internal.Intrinsics;
+import kotlin.reflect.KType;
+import kotlin.reflect.jvm.internal.KTypeImpl;
+import kotlin.reflect.jvm.internal.impl.types.typeUtil.TypeUtilsKt;
+
+@Metadata(
+   d1 = {"\u0000\u000e\n\u0000\n\u0002\u0010\u000b\n\u0002\u0018\u0002\n\u0002\b\u0005\u001a\u0014\u0010\u0000\u001a\u00020\u0001*\u00020\u00022\u0006\u0010\u0003\u001a\u00020\u0002H\u0007\u001a\u0014\u0010\u0004\u001a\u00020\u0001*\u00020\u00022\u0006\u0010\u0003\u001a\u00020\u0002H\u0007\u001a\u0014\u0010\u0005\u001a\u00020\u0002*\u00020\u00022\u0006\u0010\u0006\u001a\u00020\u0001H\u0007¨\u0006\u0007"},
+   d2 = {"isSubtypeOf", "", "Lkotlin/reflect/KType;", "other", "isSupertypeOf", "withNullability", "nullable", "kotlin-reflection"},
+   k = 2,
+   mv = {1, 7, 1},
+   xi = 48
+)
+public final class KTypes {
+   public static final boolean isSubtypeOf(KType var0, KType var1) {
+      Intrinsics.checkNotNullParameter(var0, "<this>");
+      Intrinsics.checkNotNullParameter(var1, "other");
+      return TypeUtilsKt.isSubtypeOf(((KTypeImpl)var0).getType(), ((KTypeImpl)var1).getType());
+   }
+
+   public static final boolean isSupertypeOf(KType var0, KType var1) {
+      Intrinsics.checkNotNullParameter(var0, "<this>");
+      Intrinsics.checkNotNullParameter(var1, "other");
+      return isSubtypeOf(var1, var0);
+   }
+
+   public static final KType withNullability(KType var0, boolean var1) {
+      Intrinsics.checkNotNullParameter(var0, "<this>");
+      return (KType)((KTypeImpl)var0).makeNullableAsSpecified$kotlin_reflection(var1);
+   }
+}

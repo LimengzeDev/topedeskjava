@@ -1,0 +1,43 @@
+package com.coremedia.iso.boxes;
+
+import com.googlecode.mp4parser.RequiresParseDetailAspect;
+import java.nio.ByteBuffer;
+import org.mp4parser.aspectj.lang.JoinPoint;
+import org.mp4parser.aspectj.runtime.reflect.Factory;
+
+public class SubtitleMediaHeaderBox extends AbstractMediaHeaderBox {
+   public static final String TYPE = "sthd";
+   private static final JoinPoint.StaticPart ajc$tjp_0;
+
+   static {
+      ajc$preClinit();
+   }
+
+   public SubtitleMediaHeaderBox() {
+      super("sthd");
+   }
+
+   // $FF: synthetic method
+   private static void ajc$preClinit() {
+      Factory var0 = new Factory("SubtitleMediaHeaderBox.java", SubtitleMediaHeaderBox.class);
+      ajc$tjp_0 = var0.makeSJP("method-execution", var0.makeMethodSig("1", "toString", "com.coremedia.iso.boxes.SubtitleMediaHeaderBox", "", "", "", "java.lang.String"), 30);
+   }
+
+   public void _parseDetails(ByteBuffer var1) {
+      this.parseVersionAndFlags(var1);
+   }
+
+   protected void getContent(ByteBuffer var1) {
+      this.writeVersionAndFlags(var1);
+   }
+
+   protected long getContentSize() {
+      return 4L;
+   }
+
+   public String toString() {
+      JoinPoint var1 = Factory.makeJP(ajc$tjp_0, this, this);
+      RequiresParseDetailAspect.aspectOf().before(var1);
+      return "SubtitleMediaHeaderBox";
+   }
+}

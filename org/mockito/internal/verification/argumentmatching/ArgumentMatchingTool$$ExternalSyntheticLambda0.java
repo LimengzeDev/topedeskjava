@@ -1,0 +1,16 @@
+package org.mockito.internal.verification.argumentmatching;
+
+import java.util.function.Function;
+
+// $FF: synthetic class
+public final class ArgumentMatchingTool$$ExternalSyntheticLambda0 implements Function {
+   public static final ArgumentMatchingTool$$ExternalSyntheticLambda0 INSTANCE = new ArgumentMatchingTool$$ExternalSyntheticLambda0();
+
+   // $FF: synthetic method
+   private ArgumentMatchingTool$$ExternalSyntheticLambda0() {
+   }
+
+   public final Object apply(Object var1) {
+      return ArgumentMatchingTool.lambda$getNotMatchingArgsWithSameName$0((String)var1);
+   }
+}
